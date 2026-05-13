@@ -23,6 +23,12 @@ The objective was to automate classification of vehicle damage images into categ
 
 This type of solution can help accelerate insurance claim processing and reduce manual inspection efforts.
 
+Dataset: Car Damage Assessment Dataset 
+Source: Kaggle
+Total Images: ~1500 (approximately)Image Type: RGB car images
+The dataset contains labeled images categorized into 8 damage classes.
+
+
 ---
 
 ## Key Technical Features
